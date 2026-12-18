@@ -18,7 +18,7 @@ from .utilities import new_plato_text
 def options_and_arguments():
     parser = argparse.ArgumentParser(
         description="Name-of-the-Machine ratiocinates.",
-        epilog="Example:  verb-of-the-machine input_text.txt > output_text.txt"
+        epilog="Example:  observe input_text.txt > output_text.txt"
     )
 
     # Give the access key and token, or set the environment variables in advance.
